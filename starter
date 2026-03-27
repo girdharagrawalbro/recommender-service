@@ -1,0 +1,12 @@
+tep 1 — Start Qdrant + NATS
+
+Inside recommender-service/:
+
+docker compose up -d
+Step 2 — Create venv
+python -m venv venv
+Windows
+venv\Scripts\activate
+Linux/Mac
+source venv/bin/activate
+uvicorn app:app --reload --port 8001

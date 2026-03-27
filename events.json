@@ -1,0 +1,8 @@
+{
+  "userId": "u123",
+  "postId": "p456",
+  "category": "tech",
+  "tags": ["AI", "ML"],
+  "action": "like",
+  "timestamp": 1710000000
+}
